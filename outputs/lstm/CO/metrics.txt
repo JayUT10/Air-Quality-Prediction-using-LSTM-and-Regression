@@ -1,0 +1,8 @@
+TARGET : CO (mg/m3)
+Model  : LSTM  Hidden=64  Layers=2  SeqLen=14
+Device : cuda  Training time : 7.86s
+Threshold : 0.85
+
+Train  R2=0.6296  RMSE=0.3912
+Test   R2=0.4124  RMSE=0.3524  MAE=0.2364  MAPE=29.05%
+F1=0.6864  Precision=0.6073  Recall=0.7891  AUC=0.8057

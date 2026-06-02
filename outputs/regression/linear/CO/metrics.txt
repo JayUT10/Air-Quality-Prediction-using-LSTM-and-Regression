@@ -1,0 +1,11 @@
+TARGET : CO  (mg/m3)
+Threshold : 0.85
+Training time : 0.0219 s
+
+Train  R2 = 0.7001   RMSE = 0.3514
+Test   R2 = 0.5746   RMSE = 0.2999  MAE = 0.1896  MAPE = 23.01%
+
+F1        = 0.7553
+Precision = 0.6793
+Recall    = 0.8503
+ROC - AUC = 0.8896

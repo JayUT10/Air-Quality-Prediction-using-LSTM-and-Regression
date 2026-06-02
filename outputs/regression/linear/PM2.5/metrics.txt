@@ -1,0 +1,11 @@
+TARGET : PM2.5  (ug/m3)
+Threshold : 72
+Training time : 0.0205 s
+
+Train  R2 = 0.8525   RMSE = 27.0953
+Test   R2 = 0.7157   RMSE = 23.2930  MAE = 17.4513  MAPE = 111.79%
+
+F1        = 0.8225
+Precision = 0.9205
+Recall    = 0.7433
+ROC - AUC = 0.9584

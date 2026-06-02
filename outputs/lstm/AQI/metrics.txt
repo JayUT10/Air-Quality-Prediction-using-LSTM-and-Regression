@@ -1,0 +1,8 @@
+TARGET : AQI (AQI index)
+Model  : LSTM  Hidden=64  Layers=2  SeqLen=14
+Device : cuda  Training time : 12.26s
+Threshold : 187
+
+Train  R2=0.8244  RMSE=45.5882
+Test   R2=0.7387  RMSE=50.7067  MAE=38.2058  MAPE=21.74%
+F1=0.8131  Precision=0.8616  Recall=0.7697  AUC=0.9116

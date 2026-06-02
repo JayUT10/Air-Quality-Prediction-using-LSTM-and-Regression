@@ -1,0 +1,8 @@
+TARGET : SO2 (ug/m3)
+Model  : LSTM  Hidden=64  Layers=2  SeqLen=14
+Device : cuda  Training time : 4.27s
+Threshold : 35
+
+Train  R2=0.3688  RMSE=10.8624
+Test   R2=-1.1997  RMSE=19.0800  MAE=15.2695  MAPE=37.53%
+F1=0.0922  Precision=0.1494  Recall=0.0667  AUC=0.2611

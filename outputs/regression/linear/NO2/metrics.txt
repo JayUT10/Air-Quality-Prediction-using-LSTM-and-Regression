@@ -1,0 +1,11 @@
+TARGET : NO2  (ug/m3)
+Threshold : 30
+Training time : 0.0320 s
+
+Train  R2 = 0.7352   RMSE = 19.7692
+Test   R2 = 0.6464   RMSE = 9.0806  MAE = 5.8477  MAPE = 18.04%
+
+F1        = 0.9102
+Precision = 0.9530
+Recall    = 0.8711
+ROC - AUC = 0.9521

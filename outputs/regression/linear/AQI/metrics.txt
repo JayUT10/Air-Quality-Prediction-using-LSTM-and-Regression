@@ -1,0 +1,11 @@
+TARGET : AQI  (AQI index)
+Threshold : 187
+Training time : 0.0258 s
+
+Train  R2 = 0.9204   RMSE = 30.9497
+Test   R2 = 0.9286   RMSE = 26.5099  MAE = 20.3958  MAPE = 12.95%
+
+F1        = 0.9105
+Precision = 0.8564
+Recall    = 0.9719
+ROC - AUC = 0.9785

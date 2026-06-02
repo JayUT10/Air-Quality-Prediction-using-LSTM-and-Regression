@@ -1,0 +1,8 @@
+TARGET : NO2 (ug/m3)
+Model  : LSTM  Hidden=64  Layers=2  SeqLen=14
+Device : cuda  Training time : 18.69s
+Threshold : 30
+
+Train  R2=0.4959  RMSE=25.8267
+Test   R2=-1.0856  RMSE=22.0527  MAE=18.6204  MAPE=58.22%
+F1=0.3938  Precision=0.9275  Recall=0.2500  AUC=0.5729

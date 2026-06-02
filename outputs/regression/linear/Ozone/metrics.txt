@@ -1,0 +1,11 @@
+TARGET : Ozone  (ug/m3)
+Threshold : 32
+Training time : 0.0323 s
+
+Train  R2 = 0.6684   RMSE = 10.7288
+Test   R2 = 0.7615   RMSE = 9.6386  MAE = 5.9469  MAPE = 15.20%
+
+F1        = 0.7820
+Precision = 0.7189
+Recall    = 0.8571
+ROC - AUC = 0.8871

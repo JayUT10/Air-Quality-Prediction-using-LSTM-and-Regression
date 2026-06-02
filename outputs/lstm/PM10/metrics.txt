@@ -1,0 +1,8 @@
+TARGET : PM10 (ug/m3)
+Model  : LSTM  Hidden=64  Layers=2  SeqLen=14
+Device : cuda  Training time : 13.46s
+Threshold : 200
+
+Train  R2=0.7026  RMSE=68.6276
+Test   R2=0.6284  RMSE=81.6691  MAE=57.5554  MAPE=34.19%
+F1=0.8065  Precision=0.8108  Recall=0.8021  AUC=0.9034
